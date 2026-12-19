@@ -1,0 +1,18 @@
+{
+  "name": "@livemini/connector",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@platform/event-contracts": "workspace:*",
+    "tiktok-live-connector": "2.6.0",
+    "ws": "8.23.3"
+  }
+}

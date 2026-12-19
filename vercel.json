@@ -1,8 +1,1 @@
-cat > packages/arcade-kit/vercel.json <<'EOF'
-{
-  "framework": null,
-  "installCommand": "pnpm install",
-  "buildCommand": "pnpm exec vite build examples",
-  "outputDirectory": "examples/dist"
-}
-EOF
+{"framework":"vite","buildCommand":"pnpm --filter @livemini/web build","installCommand":"pnpm install --frozen-lockfile","outputDirectory":"apps/web/dist"}

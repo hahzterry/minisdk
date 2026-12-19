@@ -1,0 +1,8 @@
+cat > packages/arcade-kit/vercel.json <<'EOF'
+{
+  "framework": null,
+  "installCommand": "pnpm install",
+  "buildCommand": "pnpm exec vite build examples",
+  "outputDirectory": "examples/dist"
+}
+EOF

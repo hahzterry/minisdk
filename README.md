@@ -64,3 +64,6 @@ that your contribution is licensed under the MIT licence of this repository.
 ## Licence
 
 [MIT](LICENSE)
+
+# Creator Academy
+See [ACADEMY-README.md](ACADEMY-README.md) for the new mobile Academy, Help Center, practice sandbox and training levels. Existing deployment and LIVE integration instructions remain in LIVEMINI-DEPLOY.md.

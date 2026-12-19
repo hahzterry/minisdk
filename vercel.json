@@ -1,1 +1,28 @@
-{"framework":"vite","buildCommand":"pnpm --filter @livemini/web build","installCommand":"pnpm install --frozen-lockfile","outputDirectory":"apps/web/dist"}
+{
+  "framework": "vite",
+  "buildCommand": "pnpm --filter @livemini/web build",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "outputDirectory": "apps/web/dist",
+  "rewrites": [
+    {
+      "source": "/academy",
+      "destination": "/academy/index.html"
+    },
+    {
+      "source": "/academy/levels",
+      "destination": "/academy/levels/index.html"
+    },
+    {
+      "source": "/academy/practice",
+      "destination": "/academy/practice/index.html"
+    },
+    {
+      "source": "/help",
+      "destination": "/help/index.html"
+    },
+    {
+      "source": "/help/:slug",
+      "destination": "/help/:slug/index.html"
+    }
+  ]
+}
